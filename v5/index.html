@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHER | Pure Performance</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+        .font-display { font-family: 'Space Grotesk', sans-serif; }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at center, rgba(40,40,40,0) 0%, rgba(5,5,5,1) 90%);
+        }
+        /* Widget Hover Effects */
+        .widget-card {
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .widget-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            transform: translateY(-4px);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed top-0 w-full z-50 flex justify-between items-center px-10 py-8 bg-gradient-to-b from-black/80 to-transparent">
+        <div class="text-2xl font-black tracking-tighter font-display">AETHER</div>
+        <div class="hidden lg:flex gap-12 text-[10px] font-bold tracking-[0.3em] uppercase opacity-60">
+            <a href="#" class="hover:opacity-100 transition">Models</a>
+            <a href="#" class="hover:opacity-100 transition">Aerodynamics</a>
+            <a href="#" class="hover:opacity-100 transition">Intelligence</a>
+            <a href="#" class="hover:opacity-100 transition">Ownership</a>
+        </div>
+        <button class="px-8 py-2.5 bg-white text-black text-[10px] font-bold uppercase tracking-widest hover:bg-gray-200 transition">Build Yours</button>
+    </nav>
+
+    <section class="relative h-[90vh] flex items-center justify-center overflow-hidden">
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-sports-car-in-a-dark-environment-with-smoke-33434-large.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <div class="relative z-10 text-center space-y-6">
+            <span class="text-xs tracking-[0.6em] uppercase text-gray-400 block">The Apex of Engineering</span>
+            <h1 class="text-7xl md:text-[9vw] font-black font-display leading-none tracking-tighter">
+                AETHER <span class="text-outline text-transparent" style="-webkit-text-stroke: 1px rgba(255,255,255,0.3)">SV-1</span>
+            </h1>
+            <div class="flex justify-center gap-4 pt-8">
+                <button class="px-10 py-4 glass text-xs font-bold uppercase tracking-widest hover:bg-white/10 transition">Explore Specs</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-[1400px] mx-auto px-8 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            
+            <div class="md:col-span-2 glass p-8 rounded-3xl widget-card flex flex-col justify-between h-64">
+                <div class="flex justify-between items-start">
+                    <span class="text-[10px] uppercase tracking-widest opacity-50 font-bold">Performance Tier</span>
+                    <div class="h-2 w-2 rounded-full bg-green-500 shadow-[0_0_10px_rgba(34,197,94,0.8)]"></div>
+                </div>
+                <div>
+                    <div class="text-6xl font-black font-display">1.89<span class="text-xl font-light opacity-50 ml-2">S</span></div>
+                    <p class="text-sm text-gray-400 mt-2">0–100 KM/H Sprint</p>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-3xl widget-card h-64 flex flex-col justify-between">
+                <span class="text-[10px] uppercase tracking-widest opacity-50 font-bold">Charge Status</span>
+                <div class="relative h-32 w-full flex items-center justify-center">
+                    <svg class="w-24 h-24 transform -rotate-90">
+                        <circle cx="48" cy="48" r="40" stroke="currentColor" stroke-width="8" fill="transparent" class="text-white/10" />
+                        <circle cx="48" cy="48" r="40" stroke="currentColor" stroke-width="8" fill="transparent" stroke-dasharray="251.2" stroke-dashoffset="50" class="text-white" />
+                    </svg>
+                    <span class="absolute text-xl font-bold">80%</span>
+                </div>
+                <p class="text-[10px] text-center uppercase tracking-tighter opacity-40">Ready for Track Mode</p>
+            </div>
+
+            <div class="glass p-8 rounded-3xl widget-card h-64 flex flex-col justify-between bg-gradient-to-br from-white/5 to-transparent">
+                <span class="text-[10px] uppercase tracking-widest opacity-50 font-bold">V-MAX</span>
+                <div>
+                    <div class="text-5xl font-black font-display tracking-tight">420</div>
+                    <p class="text-[10px] uppercase tracking-widest text-gray-500">KILOMETERS PER HOUR</p>
+                </div>
+                <div class="w-full h-1 bg-white/10 rounded-full overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-r from-gray-600 to-white"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="max-w-[1400px] mx-auto px-8 py-10">
+        <div class="grid lg:grid-cols-12 gap-6">
+            
+            <div class="lg:col-span-8 relative group overflow-hidden rounded-3xl bg-[#111]">
+                <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=1600" class="w-full h-[500px] object-cover opacity-80 group-hover:scale-105 transition duration-1000" alt="Interior">
+                <div class="absolute bottom-10 left-10 space-y-2">
+                    <h3 class="text-3xl font-bold font-display uppercase italic">The Nero Cockpit</h3>
+                    <p class="text-xs tracking-widest opacity-60">HAND-STITCHED ALCANTARA & FORGED CARBON</p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col gap-6">
+                <div class="glass p-8 rounded-3xl flex-1">
+                    <h4 class="text-xs font-bold uppercase tracking-[0.2em] mb-8">Personalization</h4>
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-light opacity-70">Exterior Paint</span>
+                            <div class="flex gap-2">
+                                <div class="w-6 h-6 rounded-full bg-white ring-2 ring-white/50 cursor-pointer"></div>
+                                <div class="w-6 h-6 rounded-full bg-red-800 cursor-pointer"></div>
+                                <div class="w-6 h-6 rounded-full bg-blue-900 cursor-pointer"></div>
+                            </div>
+                        </div>
+                        <div class="h-px bg-white/10 w-full"></div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-light opacity-70">Wheel Finish</span>
+                            <span class="text-[10px] font-bold uppercase opacity-40">Obsidian Matte</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-light opacity-70">Aero Package</span>
+                            <span class="text-[10px] font-bold uppercase opacity-40">Track Ultra</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl flex items-center justify-between group cursor-pointer">
+                    <span class="text-black font-black uppercase text-sm tracking-widest">Start Customizing</span>
+                    <svg class="w-6 h-6 text-black group-hover:translate-x-2 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="max-w-[1400px] mx-auto px-8 py-20">
+        <h2 class="text-xs font-bold tracking-[0.5em] uppercase opacity-30 mb-12 text-center">Technical Specifications</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <div class="glass p-10 rounded-3xl">
+                <h5 class="text-lg font-bold mb-4">Propulsion</h5>
+                <ul class="space-y-4 text-sm font-light text-gray-400">
+                    <li class="flex justify-between"><span>Motors</span> <span class="text-white font-medium">Tri-Motor AWD</span></li>
+                    <li class="flex justify-between"><span>Output</span> <span class="text-white font-medium">1,200 BHP</span></li>
+                    <li class="flex justify-between"><span>Torque</span> <span class="text-white font-medium">980 NM</span></li>
+                </ul>
+            </div>
+
+            <div class="glass p-10 rounded-3xl">
+                <h5 class="text-lg font-bold mb-4">Chassis</h5>
+                <ul class="space-y-4 text-sm font-light text-gray-400">
+                    <li class="flex justify-between"><span>Material</span> <span class="text-white font-medium">Monocoque Carbon</span></li>
+                    <li class="flex justify-between"><span>Suspension</span> <span class="text-white font-medium">Active Magnetic</span></li>
+                    <li class="flex justify-between"><span>Brakes</span> <span class="text-white font-medium">Carbon Ceramic</span></li>
+                </ul>
+            </div>
+
+            <div class="glass p-10 rounded-3xl">
+                <h5 class="text-lg font-bold mb-4">Intelligence</h5>
+                <ul class="space-y-4 text-sm font-light text-gray-400">
+                    <li class="flex justify-between"><span>Kernel</span> <span class="text-white font-medium">Aether OS 4.0</span></li>
+                    <li class="flex justify-between"><span>Autonomy</span> <span class="text-white font-medium">Level 3 Track</span></li>
+                    <li class="flex justify-between"><span>Connectivity</span> <span class="text-white font-medium">Starlink Integrated</span></li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-40 text-center">
+        <h2 class="text-4xl md:text-6xl font-black font-display mb-10 tracking-tight">READY TO DEFY GRAVITY?</h2>
+        <div class="flex flex-col md:flex-row justify-center gap-6">
+            <button class="px-12 py-5 bg-white text-black font-bold uppercase text-xs tracking-[0.3em] hover:bg-gray-200 transition">Place Deposit</button>
+            <button class="px-12 py-5 border border-white/20 font-bold uppercase text-xs tracking-[0.3em] hover:bg-white/5 transition">Find a Showroom</button>
+        </div>
+    </section>
+
+    <footer class="bg-[#030303] py-20 px-8 border-t border-white/5">
+        <div class="max-w-[1400px] mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-1">
+                <div class="text-2xl font-black tracking-tighter mb-6 font-display">AETHER</div>
+                <p class="text-xs leading-relaxed text-gray-500 max-w-xs uppercase tracking-widest">Global Headquarters<br>Modena, Italy</p>
+            </div>
+            <div class="flex flex-col gap-4 text-[10px] font-bold uppercase tracking-widest text-gray-400">
+                <a href="#" class="hover:text-white">Design Philosophy</a>
+                <a href="#" class="hover:text-white">Racing Heritage</a>
+                <a href="#" class="hover:text-white">Sustainability</a>
+            </div>
+            <div class="flex flex-col gap-4 text-[10px] font-bold uppercase tracking-widest text-gray-400">
+                <a href="#" class="hover:text-white">Newsletter</a>
+                <a href="#" class="hover:text-white">Investor Relations</a>
+                <a href="#" class="hover:text-white">Press Room</a>
+            </div>
+            <div class="text-right">
+                <p class="text-[10px] text-gray-600 font-bold tracking-widest uppercase">&copy; 2026 Aether Automotive. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
